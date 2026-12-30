@@ -2,9 +2,9 @@
 
 <sub>道場一 · DOJO-1 · 2026</sub>
 
-◯ DOJO-1
+# ◯ rDojo · DOJO-1
 
-proofs you can rebuild · systems that can disagree with themselves
+**proofs you can rebuild · systems that can disagree with themselves**
 
 間 · ma
 leave enough space for reality to answer
@@ -46,8 +46,9 @@ Private experimental branches inform the direction of the programme, but private
 
 </details>
 
-地図 · the research manifold
+## 地図 · the research manifold
 
+```mermaid
 flowchart TB
     D(("◯  DOJO-1<br/>間 · MA"))
 
@@ -75,104 +76,71 @@ flowchart TB
     IGB -. measured geometry .-> V
     LSAT -. structure .-> G
 
+```
+
 One identity. Many coordinate systems.
 The graph is not a hierarchy. A project can move between proof, measurement, architecture, and hypothesis as evidence changes.
 
-公開 · visible gates
+## 先端 · the living frontier
 
-Surface
+*Four questions, four laboratories. One discipline of correction.*
 
-What it explores
+| Laboratory | The question | Current evidence boundary |
+|---|---|---|
+| [tenth-discriminant](https://github.com/Dojo-1/tenth-discriminant) | Can arithmetic and geometry constrain the very same integer determinant? | Scoped Lean theorems; analytic bridges remain open. |
+| [JANUS](https://github.com/Dojo-1/JANUS) | Can mathematical dependencies be replayed without changing their meaning or evidence status? | Exact replay prototype; Lean transport laws and reported native Rattle verification. |
+| [WEAVE](https://github.com/Dojo-1/WEAVE) | What survives transport through coevolving hypercomplex attention frames? | Differentiable prototypes and matched comparisons; superiority not established. |
+| [ORBIT](https://github.com/Dojo-1/Dojo-1-ORBIT) | Can rotor and winding geometry coevolve into a realizable electromagnetic machine? | Simulation and search; current demand and hardware feasibility remain open. |
 
-Evidence posture
+```mermaid
+flowchart LR
+    Q(("問い · question"))
+    Q --> T["tenth / arithmetic ↔ geometry"]
+    Q --> J["JANUS / meaning ↔ execution"]
+    Q --> W["WEAVE / state ↔ transport"]
+    Q --> O["ORBIT / field ↔ motion"]
+    T --> E{"証 · evidence"}
+    J --> E
+    W --> E
+    O --> E
+    E -->|"survives"| K["preserve"]
+    E -->|"unresolved"| R["余白 · remainder"]
+    E -->|"fails"| C["金継ぎ · repair"]
+    C --> Q
+    R --> Q
+```
 
-Dojo-1/doubt-the-machine
+The connections are research affinities, not established equivalences. Each laboratory owns its own controls and verification boundary.
 
-A compact discipline for verifying AI-assisted claims, code, and decisions
+## 公開 · visible gates
 
-framework + falsifiers + bounded experiments
+| Surface | What it explores | Evidence posture |
+|---|---|---|
+| [Dojo-1/doubt-the-machine](https://github.com/Dojo-1/doubt-the-machine) | A compact discipline for verifying AI-assisted claims, code, and decisions | framework + falsifiers + bounded experiments |
+| [jesusvilela/connection_laplacian_lean](https://github.com/jesusvilela/connection_laplacian_lean) | Lean 4 formalization of ℤ/2 connection-Laplacian structure on finite graphs | formal / rebuildable |
+| [jesusvilela/lambda-sat-solver](https://github.com/jesusvilela/lambda-sat-solver) | Certified SAT middleware plus experiments on the structure of hardness | proof + measurement + scoped hypotheses |
+| [jesusvilela/IGBundle-LLM](https://github.com/jesusvilela/IGBundle-LLM) | Information-geometric, fiber-bundle and hyperbolic inductive bias for language models | measured geometry + active hypotheses |
+| [jesusvilela/trasgo](https://github.com/jesusvilela/trasgo) | Compact in-context semantic packets, induced protocol behavior, reversible context transport | experimental / measured fixtures |
+| [jesusvilela/aigit](https://github.com/jesusvilela/aigit) | Semantic identity, lineage, provenance, and intent-aware diffs beside Git | engineering alpha / deterministic core |
+| [jesusvilela/NETTRACER](https://github.com/jesusvilela/NETTRACER) | Local-first routing, observability, replay, and control across multiple AI runtimes | systems prototype |
+| [jesusvilela/generational-autoresearch](https://github.com/jesusvilela/generational-autoresearch) | Inheritance, bounded search, ratification, and lineage across autonomous research cycles | experimental research harness |
+| [jesusvilela/Topos-Trasgo](https://github.com/jesusvilela/Topos-Trasgo) | On-device categorical / geometric agent architecture and visual research interface | experimental systems surface |
 
-jesusvilela/connection_laplacian_lean
-
-Lean 4 formalization of ℤ/2 connection-Laplacian structure on finite graphs
-
-formal / rebuildable
-
-jesusvilela/lambda-sat-solver
-
-Certified SAT middleware plus experiments on the structure of hardness
-
-proof + measurement + scoped hypotheses
-
-jesusvilela/IGBundle-LLM
-
-Information-geometric, fiber-bundle and hyperbolic inductive bias for language models
-
-measured geometry + active hypotheses
-
-jesusvilela/trasgo
-
-Compact in-context semantic packets, induced protocol behavior, reversible context transport
-
-experimental / measured fixtures
-
-jesusvilela/aigit
-
-Semantic identity, lineage, provenance, and intent-aware diffs beside Git
-
-engineering alpha / deterministic core
-
-jesusvilela/NETTRACER
-
-Local-first routing, observability, replay, and control across multiple AI runtimes
-
-systems prototype
-
-jesusvilela/generational-autoresearch
-
-Inheritance, bounded search, ratification, and lineage across autonomous research cycles
-
-experimental research harness
-
-jesusvilela/Topos-Trasgo
-
-On-device categorical / geometric agent architecture and visual research interface
-
-experimental systems surface
 
 <sub>Repository names are coordinates, not claims of scientific priority. Follow each artifact to its own scope, controls, and reproducibility boundary.</sub>
 
-証 · evidence before aura
+## 証 · evidence before aura
 
 We use a small evidence lattice across the research programme.
 
-Mark
-
-Meaning
-
-P
-
-proved or definitionally closed for the exact typed statement
-
-A
-
-axiomatized, assumed, or surrogate-dependent
-
-M
-
-measured under a bounded instrument, dataset, range, and controls
-
-H
-
-hypothesis, conjecture, theorem target, or open bridge
-
-S
-
-semantic / architectural / design language
-
-R
-
-retired, corrected, killed, or superseded interpretation
+| Mark | Meaning |
+|---|---|
+| **P** | proved or definitionally closed for the exact typed statement |
+| **A** | axiomatized, assumed, or surrogate-dependent |
+| **M** | measured under a bounded instrument, dataset, range, and controls |
+| **H** | hypothesis, conjecture, theorem target, or open bridge |
+| **S** | semantic / architectural / design language |
+| **R** | retired, corrected, killed, or superseded interpretation |
 
 beautiful diagram  ≠ theorem
 finite benchmark   ≠ asymptotic law
@@ -182,6 +150,7 @@ higher dimension   ≠ better intelligence
 
 Promotion is not automatic. A result moves only as far as its evidence allows.
 
+```mermaid
 flowchart LR
     Q["question"] --> P["preregister<br/>prediction + kill condition"]
     P --> B["build<br/>instrument + baseline"]
@@ -195,7 +164,9 @@ flowchart LR
     H --> Q
     R --> Q
 
-間 · 余白 · 金継ぎ · 改善
+```
+
+## 間 · 余白 · 金継ぎ · 改善
 
 
 
@@ -231,7 +202,7 @@ The aesthetic is also an epistemic rule:
 
 quiet enough to see where the claim ends.
 
-🜁 the deeper weave
+## 🜁 the deeper weave
 
 The public repositories are projections of a larger research manifold. Active lanes include:
 
@@ -247,7 +218,7 @@ systems frontier · local inference · memory fabrics · compression · heteroge
 
 These lanes are allowed to meet. They are not allowed to silently become the same claim.
 
-未完 · current honest boundary
+## 未完 · current honest boundary
 
 Dojo-1 is deliberately unfinished.
 
@@ -273,7 +244,7 @@ It is:
 
 idea → operator → prediction → control → measurement → correction
 
-庭 · where to enter
+## 庭 · where to enter
 
 verify AI work          → Dojo-1/doubt-the-machine
 formal mathematics      → jesusvilela/connection_laplacian_lean
